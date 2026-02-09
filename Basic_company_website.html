@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Solutions</title>
+
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --secondary: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: var(--light);
+            color: var(--secondary);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), #6366f1);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        section {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 100%;
+            border-radius: 16px;
+        }
+
+        .cta {
+            background: var(--secondary);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            border-radius: 20px;
+            margin: 80px 20px;
+        }
+
+        .cta h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .cta button {
+            background: var(--primary);
+            border: none;
+            padding: 15px 30px;
+            font-size: 1rem;
+            color: white;
+            border-radius: 999px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .cta button:hover {
+            background: #4338ca;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 800px) {
+            .about {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Aurora Solutions</h1>
+    <p>Bright ideas. Smart technology. Real results.</p>
+</header>
+
+<section>
+    <h2 style="text-align:center; margin-bottom:40px;">What We Do</h2>
+    <div class="features">
+        <div class="card">
+            <h3>Custom Software</h3>
+            <p>We design and build reliable software tailored to your business needs.</p>
+        </div>
+        <div class="card">
+            <h3>Cloud Services</h3>
+            <p>Scale effortlessly with modern cloud architecture and secure infrastructure.</p>
+        </div>
+        <div class="card">
+            <h3>Digital Strategy</h3>
+            <p>Turn ideas into action with data-driven planning and execution.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <div>
+        <h2>About Aurora</h2>
+        <p>
+            Aurora Solutions is a forward-thinking technology company focused on
+            helping businesses grow through clean design, smart engineering,
+            and human-centered solutions.
+        </p>
+        <p style="margin-top:15px;">
+            We believe great software should feel effortless, intuitive,
+            and empowering.
+        </p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="Team working together">
+</section>
+
+<div class="cta">
+    <h2>Ready to build something great?</h2>
+    <p>Let’s talk about your next project.</p>
+    <button>Contact Us</button>
+</div>
+
+<footer>
+    © 2026 Aurora Solutions. All rights reserved.
+</footer>
+
+</body>
+</html>
